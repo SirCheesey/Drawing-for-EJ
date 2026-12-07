@@ -1,0 +1,6 @@
+Art and sound in this folder: CC0 1.0 Universal (public domain), by Kenney (www.kenney.nl).
+fx/*  : Particle Pack
+sfx/pop, ding, stuck, nope : Interface Sounds
+sfx/land, bonk             : Impact Sounds
+sfx/star, jump             : Digital Audio
+sfx/win, unlock, chime     : Music Jingles
